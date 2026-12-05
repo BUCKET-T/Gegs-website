@@ -82,7 +82,7 @@ export default function HeroAnimation() {
         {/* Bottom Footer Quote & CTA */}
         <div className="hero-footer w-full flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-6 pb-2 sm:pb-4 border-t-[2px] border-white/20 pt-3 sm:pt-6 relative z-20 will-change-[opacity]">
           <p className="font-serif italic text-xs sm:text-base text-alabaster/90 max-w-xs sm:max-w-md text-center sm:text-left">
-            Silk, wool and hand-dyed linen, sourced from eleven mills and cut in a single studio on Lagos Island.
+            Silk, wool and hand-dyed linen, sourced from eleven mills and cut in a single studio.
           </p>
         </div>
 

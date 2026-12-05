@@ -16,6 +16,14 @@ import senatorSide from '../assets/Cloth Rack_trimmed/shirt side/senator gegs si
 import senatorFront from '../assets/Cloth Rack_trimmed/shirt front/senator gegs front.webp';
 import senatorBack from '../assets/Cloth Rack_trimmed/shirt back/senator gegs back.webp';
 
+import pinkSide from '../assets/Cloth Rack_trimmed/shirt side/pink senator side.webp';
+import pinkFront from '../assets/Cloth Rack_trimmed/shirt front/pink senator front.webp';
+import pinkBack from '../assets/Cloth Rack_trimmed/shirt back/pink senator back.webp';
+
+import limitedSide from '../assets/Cloth Rack_trimmed/shirt side/limited side.webp';
+import limitedFront from '../assets/Cloth Rack_trimmed/shirt front/limited front.webp';
+import limitedBack from '../assets/Cloth Rack_trimmed/shirt back/limited back.webp';
+
 export const RACK_IMAGE = rackImg;
 
 export const COLLECTIONS = [
@@ -92,6 +100,46 @@ export const COLLECTIONS = [
         sideImg: senatorSide,
         frontImg: senatorFront,
         backImg: senatorBack,
+      },
+    ],
+  },
+
+    {
+    id: 'color-gegs',
+    name: 'THE LABEL TEE',
+    code: '01 //',
+    price: 'Inquire',
+    description:
+      'Hand-finished piece crafted in the GEGS studio with structured proportions and clean architectural lines.',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colorways: [
+      {
+        id: 'primary',
+        label: 'PRIMARY',
+        swatch: '#2563EB',
+        sideImg: pinkSide,
+        frontImg: pinkFront,
+        backImg: pinkBack,
+      },
+    ],
+  },
+
+    {
+    id: 'color-gegs',
+    name: 'THE LABEL TEE',
+    code: '01 //',
+    price: 'Inquire',
+    description:
+      'Hand-finished piece crafted in the GEGS studio with structured proportions and clean architectural lines.',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colorways: [
+      {
+        id: 'primary',
+        label: 'PRIMARY',
+        swatch: '#2563EB',
+        sideImg: limitedSide,
+        frontImg: limitedFront,
+        backImg: limitedBack,
       },
     ],
   },
