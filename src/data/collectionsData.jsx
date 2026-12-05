@@ -105,9 +105,9 @@ export const COLLECTIONS = [
   },
 
     {
-    id: 'color-gegs',
-    name: 'THE LABEL TEE',
-    code: '01 //',
+    id: 'pink-gegs',
+    name: 'THE PINK DRIP',
+    code: '05 //',
     price: 'Inquire',
     description:
       'Hand-finished piece crafted in the GEGS studio with structured proportions and clean architectural lines.',
@@ -116,7 +116,7 @@ export const COLLECTIONS = [
       {
         id: 'primary',
         label: 'PRIMARY',
-        swatch: '#2563EB',
+        swatch: '#FFB6C1',
         sideImg: pinkSide,
         frontImg: pinkFront,
         backImg: pinkBack,
@@ -125,18 +125,18 @@ export const COLLECTIONS = [
   },
 
     {
-    id: 'color-gegs',
-    name: 'THE LABEL TEE',
-    code: '01 //',
+    id: 'limited-gegs',
+    name: 'THE LIMITED TEE',
+    code: '06 //',
     price: 'Inquire',
     description:
-      'Hand-finished piece crafted in the GEGS studio with structured proportions and clean architectural lines.',
+      'Hand-finished Tee with structured proportions, silhouette and clean architectural lines.',
     sizes: ['S', 'M', 'L', 'XL'],
     colorways: [
       {
         id: 'primary',
         label: 'PRIMARY',
-        swatch: '#2563EB',
+        swatch: '#FFFF',
         sideImg: limitedSide,
         frontImg: limitedFront,
         backImg: limitedBack,
