@@ -1,4 +1,4 @@
-import rackImg from '../assets/Cloth Rack_trimmed/Garment rack.webp';
+import rackImg from '../assets/Cloth Rack_trimmed/Garment Rack.webp';
 
 import colorSide from '../assets/Cloth Rack_trimmed/shirt side/color gegs side.webp';
 import colorFront from '../assets/Cloth Rack_trimmed/shirt front/color gegs front.webp';
