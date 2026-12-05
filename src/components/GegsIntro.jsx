@@ -8,7 +8,7 @@ import {
   animateIntroStageParallax,
   resetIntroStageParallax,
 } from '../animations/GegsIntroVideoMotion';
-import heroVideo from '../assets/gegs-hero video-compressed.mp4';
+import heroVideo from '../assets/gegs-hero video-compressed.webm';
 
 const ATELIER_CARDS = [
   { code: '01 // DRAPE', title: 'HAND-CUT SILHOUETTES', style: 'bg-[#FAF6EE] text-[#141413]' },

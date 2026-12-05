@@ -2,10 +2,10 @@ import { useEffect, useRef } from 'react';
 import { initLookbookAnimations } from '../animations/LookbookMotion';
 
 // Verify the exact file extensions inside src/assets/
-import workLagoonSilkImg from '../assets/backiee-188651-landscape.jpg';
-import workVictoriaWoolImg from '../assets/backiee-296651-landscape.jpg';
-import workIndigoLinenImg from '../assets/wallpaperflare.com_wallpaper (2).jpg';
-import workAtriumCoatImg from '../assets/pexels-mohit-hambiria-92377455-31396372.jpg';
+import workLagoonSilkImg from '../assets/LagoonSilk.webp';
+import workVictoriaWoolImg from '../assets/VicotriaWool.webp';
+import workIndigoLinenImg from '../assets/IndigoLinen.webp';
+import workAtriumCoatImg from '../assets/Atrium coat.webp';
 
 const PAST_WORKS = [
   {
@@ -14,7 +14,7 @@ const PAST_WORKS = [
     category: 'BESPOKE // HAND-DRAPED',
     mill: 'Mill 02 — Como Silk',
     year: '2025',
-    note: 'Structured shoulder line paired with fluid bias-cut trousers crafted in Lagos.',
+    note: 'Structured shoulder line paired with fluid bias-cut trousers crafted in Ogun.',
     image: workLagoonSilkImg,
     accentClass: 'bg-amber-400',
   },
