@@ -8,7 +8,6 @@ export default function GarmentRack({
   items = [],
   selectedIndex = null,
   onSelectGarment,
-  onOpenAvailability,
 }) {
   const [hoveredIndex, setHoveredIndex] = useState(null);
 
@@ -29,7 +28,6 @@ export default function GarmentRack({
   const handleAvailabilityClick = () => {
     const targetIndex = activeIndex ?? 0;
     onSelectGarment?.(targetIndex);
-    
   };
 
   return (
@@ -65,9 +63,19 @@ export default function GarmentRack({
           />
         </Link>
 
-        <span className="z-10 px-3.5 py-1.5 rounded-full bg-alabaster text-charcoal border-[2px] border-charcoal shadow-[3px_3px_0px_#141413] font-mono text-[11px] sm:text-xs font-extrabold tracking-[0.18em] uppercase shrink-0">
-          {items.length} PIECES
-        </span>
+        {/* Top-Right About Link & Piece Count */}
+        <div className="z-10 flex items-center gap-2.5 sm:gap-3 shrink-0">
+          <Link
+            to="/about"
+            className="px-3.5 py-1.5 rounded-full bg-charcoal text-alabaster border-[2px] border-charcoal shadow-[3px_3px_0px_#141413] hover:bg-emerald-600 hover:-translate-y-0.5 active:translate-x-[1px] active:translate-y-[1px] font-mono text-[11px] sm:text-xs font-extrabold tracking-[0.18em] uppercase transition-all focus:outline-none"
+          >
+            ABOUT
+          </Link>
+
+          <span className="hidden sm:inline-block px-3.5 py-1.5 rounded-full bg-alabaster text-charcoal border-[2px] border-charcoal shadow-[3px_3px_0px_#141413] font-mono text-[11px] sm:text-xs font-extrabold tracking-[0.18em] uppercase">
+            {items.length} PIECES
+          </span>
+        </div>
       </div>
 
       {/* Center Stage: Proportionate Rod + Tightly Packed Trimmed Garments */}

@@ -10,6 +10,7 @@ import DesignProcess from '../components/DesignProcess';
 import ConsultationModal from '../components/ConsultationModal';
 import Footer from '../components/Footer';
 import Collections from '../pages/Collections';
+import GegsAbout from '../components/GegsAbout';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -110,6 +111,7 @@ export default function Operator() {
             }
           />
           <Route path="/collections" element={<Collections />} />
+          <Route path="/about" element={<GegsAbout />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </div>
