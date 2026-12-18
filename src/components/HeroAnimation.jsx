@@ -12,7 +12,7 @@ export default function HeroAnimation() {
   }, []);
 
   return (
-    <div ref={containerRef} className="relative z-50 w-full h-[350vh] sm:h-[400vh] bg-blue-600">
+    <div ref={containerRef} className="relative z-50 w-full h-[350vh] sm:h-[400vh] bg-charcoal">
       <div
         ref={sectionRef}
         className="sticky top-0 w-full h-screen bg-charcoal text-alabaster flex flex-col justify-between px-4 sm:px-12 md:px-20 py-6 sm:py-12 select-none overflow-hidden"
